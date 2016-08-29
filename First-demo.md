@@ -70,7 +70,7 @@ insert into genre (name) values ('vacation');
 insert into genre (name) values ('thriller');
 
 
-Thanks that, empik genres will be mapped to appropriate genre.
+Thanks to that, empik genres will be mapped to appropriate genre.
 
 - in Caro-robot/database/src/main/resources/application.properties set property:
 hibernate.hbm2ddl.auto to 'update' value and run application. Hibernate will populate previously created tables.
