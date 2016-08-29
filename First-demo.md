@@ -10,35 +10,35 @@ Steps to run:
 hibernate.hbm2ddl.auto to 'create' value and run application. Hibernate put appropriate tables into 'bookRobot' database.
 - now you have to add genres which are mandatory for retrieved books, so on postgres side execute sqls which create predefined genres:
 
-﻿insert into genre (name) values ('no category');
-insert into genre (name) values ('biographical');
-insert into genre (name) values ('economic');
-insert into genre (name) values ('kids');
-insert into genre (name) values ('youth');
-insert into genre (name) values ('house');
-insert into genre (name) values ('encyclopedia');
-insert into genre (name) values ('fantasy');
-insert into genre (name) values ('IT');
-insert into genre (name) values ('technology');
-insert into genre (name) values ('languages');
-insert into genre (name) values ('classic');
-insert into genre (name) values ('comic');
-insert into genre (name) values ('criminal');
-insert into genre (name) values ('academic_book');
-insert into genre (name) values ('kitchen');
-insert into genre (name) values ('lectures');
-insert into genre (name) values ('literature');
-insert into genre (name) values ('medicine');
-insert into genre (name) values ('science');
-insert into genre (name) values ('studen_book');
-insert into genre (name) values ('guide');
-insert into genre (name) values ('law');
-insert into genre (name) values ('romance');
-insert into genre (name) values ('prose');
-insert into genre (name) values ('sensation');
-insert into genre (name) values ('art');
-insert into genre (name) values ('vacation');
-insert into genre (name) values ('thriller');
+`﻿insert into genre (name) values ('no category');`
+`insert into genre (name) values ('biographical');`
+`insert into genre (name) values ('economic');`
+`insert into genre (name) values ('kids');`
+`insert into genre (name) values ('youth');`
+`insert into genre (name) values ('house');`
+`insert into genre (name) values ('encyclopedia');`
+`insert into genre (name) values ('fantasy');`
+`insert into genre (name) values ('IT');`
+`insert into genre (name) values ('technology');`
+`insert into genre (name) values ('languages');`
+`insert into genre (name) values ('classic');`
+`insert into genre (name) values ('comic');`
+`insert into genre (name) values ('criminal');`
+`insert into genre (name) values ('academic_book');`
+`insert into genre (name) values ('kitchen');`
+`insert into genre (name) values ('lectures');`
+`insert into genre (name) values ('literature');`
+`insert into genre (name) values ('medicine');`
+`insert into genre (name) values ('science');`
+`insert into genre (name) values ('studen_book');`
+`insert into genre (name) values ('guide');`
+`insert into genre (name) values ('law');`
+`insert into genre (name) values ('romance');`
+`insert into genre (name) values ('prose');`
+`insert into genre (name) values ('sensation');`
+`insert into genre (name) values ('art');`
+`insert into genre (name) values ('vacation');`
+`insert into genre (name) values ('thriller');`
 
 Thanks that, empik genres will be mapped to appropriate genre.
 
