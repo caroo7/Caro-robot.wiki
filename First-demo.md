@@ -30,8 +30,8 @@ insert into genre (name) values ('IT');
 
 insert into genre (name) values ('technology');
 
-insert into genre (name) values ('languages')
-;
+insert into genre (name) values ('languages');
+
 insert into genre (name) values ('classic');
 
 insert into genre (name) values ('comic');
