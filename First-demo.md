@@ -1,4 +1,5 @@
 First demo purpose is to retrieve data from empik site and save them on database.
+
 Requirements:
 - postgres database server is installed on your machine,
 - on postgres database you have to create new empty database with name 'bookRobot',
