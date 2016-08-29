@@ -11,7 +11,7 @@ Steps to run:
 hibernate.hbm2ddl.auto to 'create' value and run application (run main mathod in ParserMain). Hibernate put appropriate tables into 'bookRobot' database.
 - now you have to add genres which are mandatory for retrieved books, so on postgres side execute sqls which create predefined genres:
 
-﻿insert into genre (name) values ('no category');
+insert into genre (name) values ('no category');
 
 insert into genre (name) values ('biographical');
 
