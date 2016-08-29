@@ -2,13 +2,13 @@ First demo purpose is to retrieve data from empik site and save them on database
 
 Requirements:
 - postgres database server is installed on your machine,
-- on postgres database you have to create new empty database with name 'bookRobot',
-- in Caro-robot/database/src/main/resources/application.properties file set appropriate credentials to your database.
+- on postgres database you have to create new empty database with name 'bookRobot' (make sure you set appropriate owner on this database),
+- in Caro-robot/database/src/main/resources/application.properties file set appropriate credentials to your database (it depends on previous set user).
 
 Steps to run:
 - clone repository and checkout on FIRST_DEMO branch
 - in Caro-robot/database/src/main/resources/application.properties set property:
-hibernate.hbm2ddl.auto to 'create' value and run application. Hibernate put appropriate tables into 'bookRobot' database.
+hibernate.hbm2ddl.auto to 'create' value and run application (run main mathod in ParserMain). Hibernate put appropriate tables into 'bookRobot' database.
 - now you have to add genres which are mandatory for retrieved books, so on postgres side execute sqls which create predefined genres:
 
 ﻿insert into genre (name) values ('no category');
