@@ -1,0 +1,1 @@
+![](https://s18.postimg.org/873kdi515/architecture_robot.png)
