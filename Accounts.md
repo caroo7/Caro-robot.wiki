@@ -1,7 +1,5 @@
-AWS credentials:
-
+AWS credentials:\n
 login: Yggdrasil 
-
 pass: YggdrasilRobot
 
 login: yggdrasil_yggdrasil@wp.pl
