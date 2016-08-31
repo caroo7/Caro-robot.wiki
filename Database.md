@@ -1,1 +1,1 @@
-file:///home/karol/Downloads/database.png
+![Database schema](https://s21.postimg.org/ltun4f3ev/database.png)
