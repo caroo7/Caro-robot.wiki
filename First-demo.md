@@ -8,3 +8,5 @@ How to run?
   java -jar parser-executable.jar EMPIK. Database will' be created, ebooks from empik will be downloaded,
   everything will be saved on database and finally cache will be created (cache module will save serialized objects from database into files).
 - go to Caro-robot\web and run 'mvn jetty run' - web client will appear in browser under: 'localhost:8080/servlet' address and you can use it.
+
+FOR DEMO PURPOSES, RIGHT NOW ONLY FEW BOOKS ARE PROCESSED BECAUSE OF PERFORMANCE!
