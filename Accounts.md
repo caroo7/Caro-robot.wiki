@@ -2,7 +2,7 @@ AWS account:
 
 email: bartlomiej.lazarski@gmail.com
 
-password: Qazw1234
+password: Gerl4cht!
 
 AWS database credentials: 
 
