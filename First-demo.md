@@ -1,7 +1,7 @@
 How to run?
 
 - clone project from repository: https://github.com/caroo7/Caro-robot
-- when you are on master branch make 'mvn clean install'.
+- when you are on demo branch make 'mvn clean install'.
   If you want to change database go to Caro-robot\database\src\main\resources\application.properties
   and set appropriate database name and credentials. By default our remote database which is located on Amazon AWS server is configured.   
 - in Caro-robot\parser\target \parser-executable.jar file will be created. Run it with EMPIK parameter:
