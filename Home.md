@@ -4,6 +4,6 @@ Welcome to the bookRobot wiki!
 
 Import opotimizing in Intellij: IntelliJ Preferences->Editor->General->Auto Import->Optimize imports on the fly
 
-*Cron expression to execute every midnight*
+**Cron expression to execute every midnight**
 
 0 0 * * *
