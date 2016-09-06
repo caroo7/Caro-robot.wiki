@@ -12,3 +12,6 @@ login: Yggdrasil
 
 pass: YggdrasilRobot
 
+Local database:
+database url=jdbc:postgresql://localhost:5432/bookRobot
+
