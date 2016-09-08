@@ -10,3 +10,5 @@ How to run?
 - go to Caro-robot\web and run 'mvn jetty:run' - web client will appear in browser under: 'localhost:8080/servlet' address and you can use it.
 
 FOR DEMO PURPOSES, RIGHT NOW ONLY FEW BOOKS ARE PROCESSED BECAUSE OF PERFORMANCE!
+
+DON'T PARSE SIMULTANEOUSLY ON FEW COMPUTERS. 
